@@ -46,6 +46,7 @@ class QuestionAdmin(admin.ModelAdmin):
     readonly_fields = (
         "answered",
         "asked",
+        "duration",
         "status",
         "id",
         "log_records",

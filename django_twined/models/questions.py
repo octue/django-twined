@@ -67,7 +67,7 @@ class AbstractQuestion(models.Model):
         :return int|None:
         """
         if self.answered and self.asked:
-            return (self.answered - self.asked).seconds
+            return int((self.answered - self.asked).total_seconds())
 
     def get_duplicate(self, save=True):
         """Duplicate the question instance and optionally save to the database"""
